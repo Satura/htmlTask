@@ -1,6 +1,6 @@
 body {
   max-width: 1024px;
-  margin: 0 auto; /* вот это центрирует */
+  margin: 0 auto;
   flex: content;
 }
 
@@ -9,12 +9,12 @@ ul {
 }
 
 table {
-    border-collapse: collapse; /* убирает двойные границы */
+    border-collapse: collapse;
     width: 100%;
 }
 
 th,td {
-    border: 1px solid #ccc;   /* внутренние границы ячеек */
+    border: 1px solid #ccc;
     padding: 8px 12px;
     text-align: center;
     vertical-align: top;
@@ -30,7 +30,7 @@ th {
   display: inline-block;
   writing-mode: vertical-rl;
   text-orientation: upright;
-  vertical-align: top;  /* прижимаем к верху строки — здесь уже валидно, т.к. элемент строчный */
+  vertical-align: top;
   line-height: 1.1;
 }
 
